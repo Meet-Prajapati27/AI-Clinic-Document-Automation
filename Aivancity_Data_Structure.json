@@ -1,0 +1,29 @@
+{
+    "Contract": {
+        "student_name": "Meetkumar Prajapati",
+        "student_address": "204 Rutu Silver Residency, Gujarat, India",
+        "program": "Bachelor in AI & Data Science",
+        "start_date": "2025-09-01",
+        "end_date": "2026-06-30",
+        "tuition_fee": "9500"
+    },
+        "Certificate": {
+        "student_name": "Meetkumar Deepak PRAJAPATI",
+        "date_of_birth": "2004-05-27",
+        "place_of_birth": "Vadodara (India)",
+        "nationality": "Indian",
+        "academic_year_level": "1ère année / 1st year",
+        "program_name": "Programme Grande École (Paris Ile de France)",
+        "academic_period": "2024/2025",
+        "start_date": "2024-09-16",
+        "issue_date": "2025-07-18"
+    },
+    "Invoice": {
+        "student_name": "Meetkumar Prajapati",
+        "program": "Bachelor in AI & Data Science",
+        "invoice_number": "INV-2025-012",
+        "invoice_date": "2025-10-15",
+        "tuition_amount": "9500",
+        "due_date": "2025-10-30"
+    }
+}
